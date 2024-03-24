@@ -5,7 +5,26 @@ Pasiva | X de daño por cada nivel que hayas subido
 -- | --
 Habilidad 1 | Rest (siesta) → Descansa durante un turno y recupera un porcentaje de vida
 Habilidad 2 | Booh!: Asustas al enemigo quitándole un pequeño porcentaje de vida y le bajas la defensa.
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-180246f7-7fff-79a5-155d-d07e62ac487b"><p dir="ltr" style="line-height:1.7999999999999998;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#6fa8dc;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Tabla animaciones</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
+Animaciones
+--
+Idle (x 4 cuerpo)
+Caminar (3 lados) (x 4 cuerpo)
+Correr (x 4 cuerpo)
+Recibir daño
+Atravesar objetos
+Cambiar de cuerpo
+Transformarse en fantasma
+Rest/Siesta (habilidad 1)
+Booh! (habilidad 2)
+Morir
+Resucitar
 
+</div></b><!--EndFragment-->
+</body>
+</html>
 </div></b><!--EndFragment-->
 </body>
 </html>
